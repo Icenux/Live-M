@@ -5,6 +5,8 @@ and the project uses [Semantic Versioning](https://semver.org/). Release tags ar
 
 ## [Unreleased]
 
+## [2.1.1] - 2026-12-23
+
 ### Added
 
 - `CHANGELOG.md` and `SECURITY.md`.
@@ -15,6 +17,8 @@ and the project uses [Semantic Versioning](https://semver.org/). Release tags ar
 ### Changed
 
 - Dependabot runs on Mondays at 06:00 Europe/Prague.
+- The repository history uses the GitHub noreply address of the author; the tags `v2.0`, `2.0.0` and `2.1.0` point
+  to the rewritten commits with the same content.
 - The Arch Linux install test in the release workflow uses an image pinned to a digest.
 
 ## [2.1.0] - 2026-11-25
@@ -53,7 +57,8 @@ and the project uses [Semantic Versioning](https://semver.org/). Release tags ar
 
 First tagged version (tag `v2.0`), published as a prebuilt `.deb`.
 
-[Unreleased]: https://github.com/Icenux/Live-M/compare/2.1.0...HEAD
+[Unreleased]: https://github.com/Icenux/Live-M/compare/2.1.1...HEAD
+[2.1.1]: https://github.com/Icenux/Live-M/compare/2.1.0...2.1.1
 [2.1.0]: https://github.com/Icenux/Live-M/compare/2.0.0...2.1.0
 [2.0.0]: https://github.com/Icenux/Live-M/compare/v2.0...2.0.0
 [2.0]: https://github.com/Icenux/Live-M/releases/tag/v2.0

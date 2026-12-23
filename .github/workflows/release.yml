@@ -73,7 +73,9 @@ jobs:
   test-install-arch:
     needs: build
     runs-on: ubuntu-latest
-    container: archlinux:latest
+    # Pinned to a digest (multi-arch index of archlinux:latest, 2026-12-23). Dependabot does not bump job
+    # containers: refresh the digest by hand (`pacman -Syu` below brings the packages up to date anyway).
+    container: archlinux:latest@sha256:ff915a70e9b20e35d4bd0b596df4d5955ad252c3df03b9fcc8f71890ea5ae334
     steps:
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:

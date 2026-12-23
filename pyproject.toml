@@ -30,3 +30,11 @@ version = { attr = "livem.__version__" }
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 120
+
+[tool.ruff.lint]
+# Errors and likely bugs only. The code keeps its hand-aligned style, so `ruff format` is not used.
+select = ["E4", "E7", "E9", "F", "B"]

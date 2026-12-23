@@ -1,8 +1,10 @@
 version: 2
 updates:
   # Actions are pinned to commit SHAs, so they never update on their own. Dependabot bumps the SHA and the
-  # version comment together. The Python dependencies (psutil, setuptools) are intentionally unpinned, and
-  # nfpm (NFPM_VERSION + NFPM_SHA256 in release.yml) is not covered by Dependabot: bump it by hand.
+  # version comment together. The Python dependencies (psutil, setuptools) stay unpinned in pyproject.toml;
+  # uv.lock records the tested versions for development and for vulnerability alerts, and Dependabot keeps
+  # it current. nfpm (NFPM_VERSION + NFPM_SHA256 in release.yml) and the archlinux image digest are not
+  # covered by Dependabot: bump them by hand.
   - package-ecosystem: github-actions
     directory: /
     schedule:
@@ -13,3 +15,10 @@ updates:
     groups:
       actions:
         patterns: ["*"]
+  - package-ecosystem: uv
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: "06:00"
+      timezone: Europe/Prague
